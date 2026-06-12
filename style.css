@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@300;400;500;600&display=swap');
+
+:root {
+    --cor-principal: #284260;
+    --cor-destaque: #fac900;
+    --cor-historia: #c75eeb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: white;
+    font-family: "Bai Jamjuree", sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+.introducao {
+    color: var(--cor-principal);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-top: 10px;
+    overflow: hidden;
+    width: 100%;
+    word-wrap: break-word;
+}
+
+p {
+    padding-top: 10px;
+}
+
+#tangram-caixa {
+    width: 95%;          /* Ocupa quase toda a largura em telas pequenas */
+    max-width: 700px;    /* Mas não passa de 700px em telas grandes */
+    height: 400px;       /* Reduzi um pouco a altura para caber melhor em tablets */
+    border: 2px solid var(--cor-destaque);
+    border-radius: 20px;
+    position: relative; 
+    margin: 0 auto 20px auto; /* Centraliza a caixa */
+    overflow: hidden;
+}
+
+.tangram-imagem {
+    position: absolute;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+    /* Altere a transição para ser mais específica e rápida */
+    transition: transform 0.1s linear, left 0s, top 0s; 
+    /* Garante que ela comece com um estado de transformação definido */
+    transform: rotate(0deg); 
+}
+
+.controles {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap; /* Garante que caiba em telas estreitas */
+    margin-top: 20px;
+}
+
+button {
+    background-color: var(--cor-destaque);
+    color: var(--cor-principal);
+    border: none;
+    border-radius: 15px;
+    margin: 5px;
+    padding: 10px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: "Bai Jamjuree", sans-serif;
+}
+
+button:hover {
+    background-color: #e0e0e0;
+}
